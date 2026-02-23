@@ -1,0 +1,94 @@
+body{
+margin:0;
+background:#0b0b0f;
+color:white;
+font-family:'Inter',sans-serif;
+overflow-x:hidden;
+}
+
+/* Sections */
+section{
+min-height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:40px 20px;
+}
+
+/* HERO */
+.title{
+font-size:clamp(2.5rem,8vw,5rem);
+font-weight:700;
+letter-spacing:-2px;
+}
+
+.subtitle{
+color:#a1a1aa;
+font-size:clamp(1rem,3vw,1.4rem);
+}
+
+/* STORY */
+.line{
+font-size:clamp(1.4rem,4vw,2rem);
+margin:30px 0;
+opacity:0;
+}
+
+/* CARDS */
+.cards{
+display:flex;
+flex-wrap:wrap;
+gap:20px;
+justify-content:center;
+}
+
+.card{
+padding:25px 40px;
+border-radius:20px;
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(15px);
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 25px rgba(122,162,255,0.4);
+}
+
+/* SECRET */
+.secret button{
+padding:15px 30px;
+border:none;
+border-radius:30px;
+background:#7aa2ff;
+color:white;
+font-size:1rem;
+cursor:pointer;
+}
+
+.hidden-msg{
+opacity:0;
+margin-top:20px;
+font-size:1.5rem;
+transition:0.6s;
+}
+
+/* END */
+.ending h2{
+font-family:'Playfair Display',serif;
+font-size:clamp(2.5rem,6vw,4rem);
+}
+
+/* Cursor glow */
+.cursor-glow{
+position:fixed;
+width:300px;
+height:300px;
+background:radial-gradient(circle,#7aa2ff55,transparent);
+pointer-events:none;
+transform:translate(-50%,-50%);
+filter:blur(80px);
+z-index:-1;
+}
